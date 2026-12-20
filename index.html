@@ -5,869 +5,1067 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Saurav Portfolio</title>
-  <link rel = "icon" href = "./images/title.png" type = "image/x-icon">
-
-
-  <!-- 
-    - custom css link
-  -->
+  <title>Saurav | Senior Flutter Developer | Backend Engineer</title>
+  <meta name="description" content="Saurav is a senior Flutter developer and backend engineer with 3+ years of experience across 16 mobile projects, including 11 apps published on both Android and iOS.">
   <link rel="stylesheet" href="style.css">
-
-  <!-- 
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Roboto:wght@400;700&family=Saira+Stencil+One&display=swap"
-    rel="stylesheet">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://saurav-arora-flutter-portfolio.hollowmimosa32.chatgpt.site/">
+  <meta name="theme-color" content="#0c0b13">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Saurav | Senior Flutter Developer | Backend Engineer">
+  <meta property="og:description" content="Saurav is a senior Flutter developer and backend engineer with 3+ years of experience across 16 mobile projects, including 11 apps published on both Android and iOS.">
+  <meta property="og:image" content="https://saurav-arora-flutter-portfolio.hollowmimosa32.chatgpt.site/images/preview.png">
+  <meta property="og:image:alt" content="Saurav, Senior Flutter Developer | Backend Engineer.">
+  <meta property="og:url" content="https://saurav-arora-flutter-portfolio.hollowmimosa32.chatgpt.site/">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body id="top" class="dark_theme">
 
-  <!-- 
-    - #HEADER
-  -->
+  <!-- Top Progress Bar -->
+  <div id="scroll-progress" class="scroll-progress-bar"></div>
 
+  <!-- Toast Alert -->
+  <div id="toast" class="toast-popup" role="alert">
+    <ion-icon aria-hidden="true">✓</ion-icon>
+    <span id="toast-message">Copied to clipboard!</span>
+  </div>
+
+  <!-- ==================== HEADER ==================== -->
   <header class="header" data-header>
-    <div class="container">
+    <div class="container nav-container">
 
-      <h1 class="h1 logo">
-        <a href="#">Saurav<span>.</span></a>
-      </h1>
-
-      <div class="navbar-actions">
-
-        <button class="theme-btn" aria-label="Change Theme" title="Change Theme" data-theme-btn>
-          <span class="icon"></span>
-        </button>
-
-      </div>
-
-      <button class="nav-toggle-btn" aria-label="Toggle Menu" title="Toggle Menu" data-nav-toggle-btn>
-        <span class="one"></span>
-        <span class="two"></span>
-        <span class="three"></span>
-      </button>
+      <a href="#home" class="brand-wrap" aria-label="Saurav Home">
+        
+        <div class="brand-text">
+          <span class="brand-name">Saurav<span class="gradient-text">.</span></span>
+          <span class="brand-role">Senior Flutter Developer | Backend Engineer</span>
+        </div>
+      </a>
 
       <nav class="navbar" data-navbar>
         <ul class="navbar-list">
-
-          <li>
-            <a href="#home" class="navbar-link">Home.</a>
-          </li>
-
-          <li>
-            <a href="#about" class="navbar-link">About.</a>
-          </li>
-
-          <li>
-            <a href="#skills" class="navbar-link">Skills.</a>
-          </li>
-
-          <li>
-            <a href="#portfolio" class="navbar-link">Portfolio.</a>
-          </li>
-
-          <li>
-            <a href="#contact" class="navbar-link">Contact.</a>
-          </li>
-
+          <li><a href="#home" class="navbar-link" data-nav-link>Home</a></li>
+          <li><a href="#flagship" class="navbar-link" data-nav-link>Projects</a></li>
+          <li><a href="#projects" class="navbar-link" data-nav-link>Other projects</a></li>
+          <li><a href="#skills" class="navbar-link" data-nav-link>Skills</a></li>
+          <li><a href="#experience" class="navbar-link" data-nav-link>Experience</a></li>
+          <li><a href="#education" class="navbar-link" data-nav-link>Education</a></li>
+          <li><a href="#contact" class="navbar-link" data-nav-link>Contact</a></li>
         </ul>
       </nav>
+
+      <div class="header-actions">
+        <!-- Theme Toggle -->
+        <button class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode" data-theme-btn title="Toggle theme">
+          <ion-icon aria-hidden="true" class="moon">☾</ion-icon>
+          <ion-icon aria-hidden="true" class="sun">☀</ion-icon>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary nav-talk-btn">Let’s talk →</a>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-nav-toggle" aria-label="Toggle Navigation" data-nav-toggle>
+          <span></span><span></span><span></span>
+        </button>
+      </div>
 
     </div>
   </header>
 
-
-
-
-
   <main>
-    <article class="container">
 
-      <!-- 
-        - #HERO
-      -->
-
-      <section class="hero" id="home">
-
-        <figure class="hero-banner">
-
-          <picture>
-            <source srcset="./images/hero-banner.png" media="(min-width: 768px)">
-            <source srcset="./images/hero-banner-md.png" media="(min-width: 500px)">
-            <img src="./images/hero-banner-sm.png" alt="A man in a blue shirt with a happy expression"
-              class="w-100">
-          </picture>
-
-        </figure>
-
-        <div class="hero-content">
-
-          <h2 class="h2 hero-title">We Design & Build Creative Products</h2>
-
-          <a href="#contact" class="btn btn-primary">Get in touch</a>
-
-        </div>
-
-        <ul class="hero-social-list">
-
-          <li>
-            <a href="https://www.facebook.com/souravarora2304?mibextid=ZbWKwL" class="hero-social-link">
-              <ion-icon name="logo-facebook"></ion-icon>
-
-              <div class="tooltip">Facebook</div>
-            </a>
-          </li>
-
-          <li>
-            <a href="https://instagram.com/sourav_arora04?igshid=ZDdkNTZiNTM=" class="hero-social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
-
-              <div class="tooltip">Instagram</div>
-            </a>
-          </li>
-
-          <li>
-            <a href="https://wa.me/919914653675" class="hero-social-link">
-              <ion-icon name="logo-whatsapp"></ion-icon>
-
-              <div class="tooltip">WhatsApp</div>
-            </a>
-          </li>
-
-        </ul>
-
-        <a href="#stats" class="scroll-down">Scroll</a>
-
-      </section>
-
-
-
-
-
-      <!-- 
-        - #STATS
-      -->
-
-      <section class="stats" id="stats">
-        <ul class="stats-list">
-
-          <li class="stats-card">
-            
-
-              <div class="card-icon">
-                <img src="./images/stats-card_icon-1.png" alt="Badge icon">
-              </div>
-
-              <h2 class="h2 card-title">
-                2 <strong>Years of Experience</strong>
-              </h2>
-
-              <ion-icon name="chevron-forward-outline"></ion-icon>
-
-            </a>
-          </li>
-
-          <li class="stats-card">
-
-              <div class="card-icon">
-                <img src="./images/stats-card_icon-2.png" alt="Checkmark icon">
-              </div>
-
-              <h2 class="h2 card-title">
-                100+ <strong>Completed Projects</strong>
-              </h2>
-
-              <ion-icon name="chevron-forward-outline"></ion-icon>
-
-            </a>
-          </li>
-
-          <li class="stats-card">
-
-              <div class="card-icon">
-                <img src="./images/stats-card_icon-3.png" alt="Peoples rating icon">
-              </div>
-
-              <h2 class="h2 card-title">
-                50+ <strong>Happy Clients</strong>
-              </h2>
-
-              <ion-icon name="chevron-forward-outline"></ion-icon>
-
-            </a>
-          </li>
-
-        </ul>
-      </section>
-
-
-
-
-
-      <!-- 
-        - #ABOUT
-      -->
-
-      <section class="about" id="about">
-
-        <figure class="about-banner">
-          <img src="./images/about-banner.png" alt="A man in a alice blue shirt with a thinking expression"
-            class="w-100">
-        </figure>
-
-        <div class="about-content section-content">
-
-          <p class="section-subtitle">About me</p>
-
-          <h2 class="h3 section-title">Need a Creative Product? I can Help You!</h2>
-
-          <p class="section-text">
-            Hi! I’m Saurav, and I’m a developer who has passion for building clean web applications with intuitive
-            functionalities. I enjoy the process of turning ideas into reality using creative solutions. I’m always
-            curious about
-            learning new skills, tools, and concepts. In addition to working on various solo full stack projects, I have
-            worked with
-            creative teams, which involves daily stand-ups and communications, source control, and project management.
-          </p>
-
-          <div class="btn-group">
-            <a href="#contact"><button class="btn btn-secondary">Hire me</button></a>
-
-            <a href="./images/CVV Saurav.pdf" download><button class="btn btn-primary">Download CV</button></a>
-          </div>
-
-        </div>
-
-      </section>
-
-
-
-
-
-      <!-- 
-        - #SKILLS
-      -->
-
-      <section class="skills" id="skills">
-
-        <div class="skills-content section-content">
-
-          <p class="section-subtitle">My skills</p>
-
-          <h2 class="h3 section-title">What My Programming Skills Included?</h2>
-
-          <p class="section-text">
-            I develop simple, intuitive and responsive user interface that helps users get things done with less effort
-            and time
-            with those technologies.
-          </p>
-
-          <div class="skills-toggle" data-toggle-box>
-            <button class="toggle-btn active" data-toggle-btn>Skills</button>
-
-            <button class="toggle-btn" data-toggle-btn>Tools</button>
-          </div>
-
-        </div>
-
-        <div class="skills-box" data-skills-box>
-
-          <ul class="skills-list">
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">HTML5</div>
-
-                <div class="card-icon">
-                  <img src="./images/html5.png" alt="HTML5 logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">CSS3</div>
-
-                <div class="card-icon">
-                  <img src="./images/css3.png" alt="CSS3 logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">JavaScript</div>
-
-                <div class="card-icon">
-                  <img src="./images/javascript.png" alt="JavaScript logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">TypeScript</div>
-
-                <div class="card-icon">
-                  <img src="./images/typescript.png" alt="TypeScript logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">jQuery</div>
-
-                <div class="card-icon">
-                  <img src="./images/jquery.png" alt="jQuery logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">Bootstrap</div>
-
-                <div class="card-icon">
-                  <img src="./images/bootstrap.png" alt="Bootstrap logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">Angular</div>
-
-                <div class="card-icon">
-                  <img src="./images/angular.png" alt="Angular logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">React</div>
-
-                <div class="card-icon">
-                  <img src="./images/react.png" alt="React logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">Vue</div>
-
-                <div class="card-icon">
-                  <img src="./images/vue.png" alt="Vue logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">Firebase</div>
-
-                <div class="card-icon">
-                  <img src="./images/firebase.png" alt="Firebase logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">PugJs</div>
-
-                <div class="card-icon">
-                  <img src="./images/pugjs.png" alt="PugJs logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">SASS</div>
-
-                <div class="card-icon">
-                  <img src="./images/sass.png" alt="SASS logo">
-                </div>
-              </div>
-            </li>
-
-          </ul>
-
-          <ul class="tools-list">
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">Ajax</div>
-
-                <div class="card-icon">
-                  <img src="./images/ajax.png" alt="Ajax logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">Gulp</div>
-
-                <div class="card-icon">
-                  <img src="./images/gulp.png" alt="Gulp logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">Webpack</div>
-
-                <div class="card-icon">
-                  <img src=".//images/webpack.png" alt="Webpack logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">Git</div>
-
-                <div class="card-icon">
-                  <img src="./images/git.png" alt="Git logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">Npm</div>
-
-                <div class="card-icon">
-                  <img src="./images/npm.png" alt="Npm logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">Command Line</div>
-
-                <div class="card-icon">
-                  <img src="./images/command.png" alt="Command Line logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">VS Code</div>
-
-                <div class="card-icon">
-                  <img src="./images/vs-code.png" alt="VS Code logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">Trello</div>
-
-                <div class="card-icon">
-                  <img src="./images/trello.png" alt="Trello logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">ClickUp</div>
-
-                <div class="card-icon">
-                  <img src="./images/clickup.png" alt="ClickUp logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">Slack</div>
-
-                <div class="card-icon">
-                  <img src="./images/slack.png" alt="Slack logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">Photoshop</div>
-
-                <div class="card-icon">
-                  <img src="./images/photoshop.png" alt="Photoshop logo">
-                </div>
-              </div>
-            </li>
-
-            <li>
-              <div class="skill-card">
-                <div class="tooltip">Adobe XD</div>
-
-                <div class="card-icon">
-                  <img src="./images/adobe-xd.png" alt="Adobe XD logo">
-                </div>
-              </div>
-            </li>
-
-          </ul>
-
-        </div>
-
-      </section>
-
-
-
-
-
-      <!-- 
-        - #PROJECTS
-      -->
-
-      <section class="project" id="portfolio">
-        <ul class="project-list">
-          <li>
-            <div class="project-content section-content">
-              <p class="section-subtitle">My Works</p>
-              <h2 class="h3 section-title">See My Works Which Will Amaze You!</h2>
-              <p class="section-text">
-                We develop the best quality website that serves for the long-term. Well-documented, clean, easy and
-                elegant interface
-                helps any non-technical clients.
-                Click Below Button For Source Code of the Project's.
-              </p>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home">
+<div class="container intro"><div>
+<a class="available" href="#contact">Open to full-time and project work <span aria-hidden="true">→</span></a>
+<h1>Saurav<span>.</span></h1>
+<h2 class="professional-title" aria-label="Senior Flutter Developer | Backend Engineer">Senior Flutter Developer<span class="divider"> | </span><span class="backend">Backend Engineer</span></h2>
+<p>I build Flutter apps and backend services. I’ve worked with clients in eight countries and led development teams of up to five people.</p>
+<div class="actions"><a class="btn btn-primary" href="#flagship">View projects ↓</a><a class="btn btn-secondary" download="Saurav-Resume.pdf" href="./images/Resume.pdf">Résumé ⇩</a></div>
+<div class="net"><a href="https://www.linkedin.com/in/saurav-arora-7b3569241" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+          <svg class="mark" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M4 1H20Q23 1 23 4V20Q23 23 20 23H4Q1 23 1 20V4Q1 1 4 1ZM4.5 9H8V20H4.5ZM6.25 4a1.9 1.9 0 1 1 -.01 0ZM10 9H13.3V10.5C15 7.5 20.5 7.8 20.5 13.2V20H17V14C17 11 13.5 11 13.5 14V20H10Z"/></svg>
+        </a><a href="https://github.com/saurav-arora23" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+          <svg class="mark" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .6a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.16c-3.24.7-3.92-1.37-3.92-1.37-.53-1.35-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.03 1.78 2.72 1.27 3.38.97.11-.75.41-1.27.74-1.56-2.58-.29-5.3-1.29-5.3-5.74 0-1.27.46-2.31 1.2-3.13-.12-.3-.52-1.48.12-3.08 0 0 .98-.31 3.2 1.2a11.1 11.1 0 0 1 5.82 0c2.22-1.51 3.2-1.2 3.2-1.2.64 1.6.24 2.78.12 3.08.74.82 1.2 1.86 1.2 3.13 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .6Z"/></svg>
+        </a><a href="https://wa.me/919914653675" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp">
+          <svg class="mark" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill="none" stroke="currentColor" stroke-width="1.9" d="M2 22l1.5-5A10 10 0 1 1 7 20.5Z"/><path d="M8 6.6c-.7 0-1.7 1.3-1.7 2.5 0 2.9 4.7 8.1 8.8 8.1 1.2 0 2.7-1 2.6-2.5l-3.1-1.5-1.4 1.4q-2.7-1.2-4-3.9l1.2-1.3-1.3-2.8Z"/></svg>
+        </a><a href="mailto:officialsourav2304@gmail.com" class="social-link" aria-label="Email">
+          <svg class="mark" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><g fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M3 6l9 7 9-7"/></g></svg>
+        </a></div></div>
+<div class="simulator-wrapper">
+<div class="orbit"></div><div class="shards" aria-hidden="true"></div>
+<div class="device">
+<div class="clock">9:41 <i></i> ▴ ▰</div>
+<div aria-live="polite"><div class="sample active" id="view-fintech">
+<div class="appname"><b>◈</b> Empower Loans</div>
+<div class="balance">Active loan<strong>₹4,85,000</strong>
+<svg viewBox="0 0 210 56" aria-hidden="true"><defs><linearGradient id="g0" x2="0" y2="1"><stop stop-color="white" stop-opacity=".45"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient></defs><path d="M0 44 Q18 40 27 31 T54 32 T89 21 T120 20 T150 16 T181 14 L205 4 V56 H0" fill="url(#g0)"/><path d="M0 44 Q18 40 27 31 T54 32 T89 21 T120 20 T150 16 T181 14 L205 4" fill="none" stroke="white" stroke-width="2"/><circle cx="205" cy="4" r="4" fill="white"/></svg>Next EMI · ₹14,250 on 10 Dec</div>
+<h3>Overview</h3><div class="item"><b>✓</b>Lead verification<em>Approved</em></div><div class="item"><b>✓</b>KYC agreement<em>Signed</em></div><div class="item"><b>✓</b>EMI autopay<em>Active</em></div></div><div class="sample " id="view-wellbeing">
+<div class="appname"><b>◈</b> MORX (Mindlock)</div>
+<div class="balance">Parental controls<strong>Shield on</strong>
+<svg viewBox="0 0 210 56" aria-hidden="true"><defs><linearGradient id="g1" x2="0" y2="1"><stop stop-color="white" stop-opacity=".45"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient></defs><path d="M0 44 Q18 40 27 31 T54 32 T89 21 T120 20 T150 16 T181 14 L205 4 V56 H0" fill="url(#g1)"/><path d="M0 44 Q18 40 27 31 T54 32 T89 21 T120 20 T150 16 T181 14 L205 4" fill="none" stroke="white" stroke-width="2"/><circle cx="205" cy="4" r="4" fill="white"/></svg>App and web protection</div>
+<h3>Overview</h3><div class="item"><b>✓</b>Instagram<em>Blocked</em></div><div class="item"><b>✓</b>YouTube Gaming<em>Blocked</em></div><div class="item"><b>✓</b>Web filter<em>Active</em></div></div><div class="sample " id="view-ai">
+<div class="appname"><b>◈</b> Cashira AI</div>
+<div class="balance">Voice assistant<strong>Synced</strong>
+<svg viewBox="0 0 210 56" aria-hidden="true"><defs><linearGradient id="g2" x2="0" y2="1"><stop stop-color="white" stop-opacity=".45"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient></defs><path d="M0 44 Q18 40 27 31 T54 32 T89 21 T120 20 T150 16 T181 14 L205 4 V56 H0" fill="url(#g2)"/><path d="M0 44 Q18 40 27 31 T54 32 T89 21 T120 20 T150 16 T181 14 L205 4" fill="none" stroke="white" stroke-width="2"/><circle cx="205" cy="4" r="4" fill="white"/></svg>Project Sync added to calendar</div>
+<h3>Overview</h3><div class="item"><b>✓</b>Start time<em>10 AM</em></div><div class="item"><b>✓</b>End time<em>11 AM</em></div><div class="item"><b>✓</b>Google Calendar<em>Synced</em></div></div><div class="sample " id="view-mobility">
+<div class="appname"><b>◈</b> Qwiker Taxi</div>
+<div class="balance">Driver arriving in<strong>4 min</strong>
+<svg viewBox="0 0 210 56" aria-hidden="true"><defs><linearGradient id="g3" x2="0" y2="1"><stop stop-color="white" stop-opacity=".45"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient></defs><path d="M0 44 Q18 40 27 31 T54 32 T89 21 T120 20 T150 16 T181 14 L205 4 V56 H0" fill="url(#g3)"/><path d="M0 44 Q18 40 27 31 T54 32 T89 21 T120 20 T150 16 T181 14 L205 4" fill="none" stroke="white" stroke-width="2"/><circle cx="205" cy="4" r="4" fill="white"/></svg>Toyota Camry · On the way</div>
+<h3>Overview</h3><div class="item"><b>✓</b>Live GPS<em>Active</em></div><div class="item"><b>✓</b>Trip fare<em>$24.50</em></div><div class="item"><b>✓</b>Payment<em>Stripe</em></div></div></div></div><div class="switches" aria-label="App previews"><button data-sim-tab="fintech" class="active" aria-pressed="true">Fintech</button><button data-sim-tab="wellbeing" class="" aria-pressed="false">Wellbeing</button><button data-sim-tab="ai" class="" aria-pressed="false">AI Voice</button><button data-sim-tab="mobility" class="" aria-pressed="false">Mobility</button></div><small class="mock-label">Interactive mockups · Sample data</small></div></div></section>
+<section class="metrics-section">
+      <div class="container">
+        <div class="metrics-grid">
+
+          <div class="metric-card">
+            <div class="metric-icon-box"><ion-icon aria-hidden="true">▣</ion-icon></div>
+            <div>
+              <div class="metric-number"><span data-counter="3">3</span>+ Years</div>
+              <p class="metric-label">Professional Experience</p>
             </div>
-          </li>
+          </div>
 
-          <li>
-            <a href="https://github.com/Shivanchu/Portfolio2/tree/8825301bf429ecc303ea44c3282fc5183c824236" class="project-card">
-              <figure class="card-banner">
-                <img src="./images/project-1.png" class="w-100" alt="A macintosh on a yellow background.">
-              </figure>
-              <div class="card-content">
-                <h3 class="h4 card-title">PortFolio Website</h3>
-                <time class="publish-date" datetime="2022-04">July 2023</time>
+          <div class="metric-card">
+            <div class="metric-icon-box"><ion-icon aria-hidden="true">⊞</ion-icon></div>
+            <div>
+              <div class="metric-number">16</div>
+              <p class="metric-label">Mobile projects</p>
+            </div>
+          </div>
+
+          <div class="metric-card">
+            <div class="metric-icon-box"><ion-icon aria-hidden="true">◴</ion-icon></div>
+            <div>
+              <div class="metric-number">11</div>
+              <p class="metric-label">Published on Android &amp; iOS</p>
+            </div>
+          </div>
+
+          <div class="metric-card">
+            <div class="metric-icon-box"><ion-icon aria-hidden="true">✓</ion-icon></div>
+            <div>
+              <div class="metric-number">99%</div>
+              <p class="metric-label">Estimated crash-free rate</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FLAGSHIP SHOWCASE ==================== -->
+    <section class="flagship-section" id="flagship"><div class="container">
+<div class="section-header"><span class="section-pill">Android &amp; iOS</span>
+<h2 class="section-title">Featured <span class="gradient-text">projects</span></h2>
+<p class="section-subtitle">My latest project is Empower Loans at Credifin, where I lead the team and handle all Flutter development.</p></div>
+
+<article class="release main-loan">
+  <div class="release-copy">
+    <small>Credifin · FinTech · Internal testing</small>
+    <h3>Empower Loans</h3>
+    <p class="release-blurb">I lead the team building one lending app for employees, customers and dealers. I built the Flutter workflows for leads, EMI payments and loan documents, plus native home screen widgets and quick links.</p>
+    <div class="project-card-tags"><span class="tech-badge">Flutter</span><span class="tech-badge">BLoC</span><span class="tech-badge">Kotlin</span><span class="tech-badge">Swift</span></div>
+  </div>
+  <div class="loan-panel" aria-label="Conceptual loan screen with sample data">
+    <div class="loan-sample">
+      <div>Loan overview <span>Active</span></div>
+      <strong>₹4,85,000</strong>
+      <p>Next EMI · ₹14,250</p>
+      <div class="loan-steps"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+      <div>Repayment progress <span>5 of 8</span></div>
+    </div>
+    <small>Concept preview · Sample data</small>
+  </div>
+</article>
+<div class="releases"><article class="release">
+ <div class="poster"><div class="concept" aria-hidden="true"><small>CONCEPT</small><strong>7 + 5</strong>Practice quizzes</div>
+ <img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://play-lh.googleusercontent.com/LKD7uBhnhpmp7zYqitrIszaegAy7kKv88ADXpPoBX1aXNT8qivOSE0qBEWaReUnudKN-XpJh8D3hmJIpGFHztw=w526-h296" alt="LogicZ screenshot from Google Play"></div>
+ <div class="release-copy"><small>Math & logic</small><h3>LogicZ</h3><p class="release-blurb">Math and logic quizzes with progress tracking for families.</p><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.app.logicz" target="_blank" rel="noopener noreferrer" aria-label="LogicZ on Google Play">Google Play <span aria-hidden="true">→</span></a><a href="https://apps.apple.com/app/id6759779150" target="_blank" rel="noopener noreferrer" aria-label="LogicZ on App Store">App Store <span aria-hidden="true">→</span></a></div></div></article><article class="release">
+ <div class="poster"><div class="concept" aria-hidden="true"><small>CONCEPT</small><strong>10:30</strong>Team check-in</div>
+ <img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://play-lh.googleusercontent.com/xwdSX3bI29l52VEv-jKQZWfy42BJdTqc_b7ePllP_YEYwoDcsiiF-pO1EW7DrXGhuVGZ2vugdetH9G0rElrjQg=w526-h296" alt="Cashira Smart Calendar screenshot from Google Play"></div>
+ <div class="release-copy"><small>AI scheduling</small><h3>Cashira Smart Calendar</h3><p class="release-blurb">A calendar that turns voice and chat requests into events.</p><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.cashira.cashira" target="_blank" rel="noopener noreferrer" aria-label="Cashira Smart Calendar on Google Play">Google Play <span aria-hidden="true">→</span></a><a href="https://apps.apple.com/in/app/cashira-smart-calendar/id6749051251" target="_blank" rel="noopener noreferrer" aria-label="Cashira Smart Calendar on App Store">App Store <span aria-hidden="true">→</span></a></div></div></article><article class="release">
+ <div class="poster"><div class="concept" aria-hidden="true"><small>CONCEPT</small><strong>3 offers</strong>Product trials</div>
+ <img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://play-lh.googleusercontent.com/T_zyN57GO1CjSit4-LqM2roM1OxuSRo9gMKUodugNBdYztsAXVYpD0T1fpacLPArLcALciAeecQkWlew0ety=w526-h296" alt="Vankazo screenshot from Google Play"></div>
+ <div class="release-copy"><small>Shopping</small><h3>Vankazo</h3><p class="release-blurb">Product discovery and checkout with PayPal, Stripe and Klarna.</p><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.vankazo.vankazo" target="_blank" rel="noopener noreferrer" aria-label="Vankazo on Google Play">Google Play <span aria-hidden="true">→</span></a><a href="https://apps.apple.com/app/id6744322597" target="_blank" rel="noopener noreferrer" aria-label="Vankazo on App Store">App Store <span aria-hidden="true">→</span></a></div></div></article><article class="release" id="caro2">
+<div class="poster"><div class="concept" aria-hidden="true"><small>CONCEPT</small><strong>2 bids</strong>Towing request</div></div>
+<div class="release-copy"><small>Roadside Assistance</small><h3>CarO2</h3><p class="release-blurb">One app for customers, service providers and admins, with live tracking, live chat and competitive bids.</p><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.app.car02" target="_blank" rel="noopener noreferrer" aria-label="CarO2 on Google Play">Google Play →</a><a href="https://apps.apple.com/app/id6762609155" target="_blank" rel="noopener noreferrer" aria-label="CarO2 on App Store">App Store →</a></div></div></article><article class="release">
+ <div class="poster"><div class="concept" aria-hidden="true"><small>CONCEPT</small><strong>14:00</strong>Next appointment</div>
+ <img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://play-lh.googleusercontent.com/GU0d-ylpDFu58wexgvb8nM5jcpa_IHBdQJ0WHXnZ0I0WarydZh_Bcc78vKaRtZLDlNhm=w526-h296" alt="HTC Santé screenshot from Google Play"></div>
+ <div class="release-copy"><small>Health & wellness</small><h3>HTC Santé</h3><p class="release-blurb">Wellness appointments, progress tracking and care programs.</p><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.htcsante.htcsante" target="_blank" rel="noopener noreferrer" aria-label="HTC Santé on Google Play">Google Play <span aria-hidden="true">→</span></a><a href="https://apps.apple.com/app/id6742103810" target="_blank" rel="noopener noreferrer" aria-label="HTC Santé on App Store">App Store <span aria-hidden="true">→</span></a></div></div></article></div></div></section>
+    <!-- Other projects -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <details class="more-projects">
+          <summary><span>Other projects <small id="other-count"></small></span></summary>
+          <div class="project-filter-bar">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="lead">Team leadership</button>
+
+            <button class="filter-btn" data-filter="wellbeing">Digital wellbeing</button>
+            <button class="filter-btn" data-filter="ai">Mobility</button>
+            <button class="filter-btn" data-filter="edtech">Fitness</button>
+            <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+          </div>
+          <div class="projects-grid">
+
+          
+          <article data-role="lead" data-visibility="private" class="project-card" data-category="fintech">
+            <div class="card-top-row">
+              <div class="project-icon-badge fintech-icon"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 9L12 3L21 9H3M6 12V18M12 12V18M18 12V18M3 21H21"/></svg>
               </div>
-            </a>
-          </li>
+              <span class="project-domain-pill">FinTech &bull; NBFC</span>
+            </div>
+            <div class="stage">Confidential · Internal testing</div><h3 class="project-card-title">Empower Loans</h3>
+            <span class="team-role">Development team lead</span>
+            <p class="project-card-desc">
+              I’m building Credifin’s lending app for employees, customers and dealers. The app is in development and internal testing, with workflows for leads, EMI collections and loan documents.
+            </p>
+            <div class="project-card-features">
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Role-based security for 3 user tiers</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Lead management &amp; EMI payment records</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> PDF loan agreement generation</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Native home screen widgets and quick links</span>
+            </div>
+            <div class="integrations"><strong>Integrations</strong><p>Deep links · Push notifications</p></div>
+            <div class="project-card-tags">
+              <span class="tech-badge">Kotlin</span>
+              <span class="tech-badge">Swift</span>
+              
+              <span class="tech-badge">Flutter</span>
+              <span class="tech-badge">Dart</span>
+              <span class="tech-badge">BLoC</span>
+              <span class="tech-badge">REST APIs</span>
+            </div>
+          <template class="contribution"><h3>My role</h3><p>I lead the development team and build the Flutter app. I meet with clients to gather requirements, estimate the work and plan delivery. I built the app from scratch and review code as we test it internally. I also resolved Google Play and App Store rejections and handled production fixes and maintenance.</p></template>
+          </article>
 
-          <li>
-            <a href="https://github.com/Shivanchu/Sports-Academy-Website/tree/15647773116bff7cd3fbef85dc84db60110c5424" class="project-card">
-              <figure class="card-banner">
-                <img src="./images/project-2.png" class="w-100" alt="On a Blue background, a Wacom and a mouse.">
-              </figure>
-              <div class="card-content">
-                <h3 class="h4 card-title">Sport's Academy</h3>
-                <time class="publish-date" datetime="2022-04">April 2023</time>
+          
+          <article data-visibility="public" class="project-card" data-category="edtech">
+            <div class="card-top-row">
+              <div class="project-icon-badge edtech-icon"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M2 9L12 4L22 9L12 14ZM6 12V17Q12 22 18 17V12M22 9V16"/></svg>
               </div>
-            </a>
-          </li>
+              <span class="project-domain-pill">EdTech &bull; STEM</span>
+            </div>
+            <div class="stage">Published · Sole Flutter developer</div><h3 class="project-card-title">LogicZ</h3>
+            <p class="project-card-desc">
+              Kids' logic and math quiz platform. Parents add multiple children and monitor learning performance in real time with Arabic RTL localization.
+            </p>
+            <div class="project-card-features">
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Complete Arabic RTL &amp; MENA localization</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Multi-child parent dashboard</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> In-app purchases and Node.js Cloud Functions</span>
+            </div>
+            <div class="integrations"><strong>Integrations</strong><p>Push notifications</p></div>
+            <div class="project-card-tags">
+              <span class="tech-badge">Node.js</span>
+              <span class="tech-badge">Cloud Functions</span>
+              
+              <span class="tech-badge">Flutter</span>
+              <span class="tech-badge">Firebase</span>
+              <span class="tech-badge">Provider</span>
+              <span class="tech-badge">IAP</span>
+            </div>
+          <div class="stores"><a href="https://play.google.com/store/apps/details?id=com.app.logicz" target="_blank" rel="noopener noreferrer" aria-label="LogicZ on Google Play">Google Play <span aria-hidden="true">→</span></a><a href="https://apps.apple.com/app/id6759779150" target="_blank" rel="noopener noreferrer" aria-label="LogicZ on App Store">App Store <span aria-hidden="true">→</span></a></div><template class="contribution"><h3>My role</h3><p>I met with the client to define requirements, estimated the work and planned delivery. As the sole Flutter developer, I made the app architecture decisions. I built the app from scratch and reviewed code. I also resolved Google Play and App Store rejections and handled production fixes and maintenance.</p></template>
+          </article>
 
-          <li>
-            <a href="https://github.com/Shivanchu/Python-Logos-and-Drawings/tree/60c470d4ea949fc73bca17c4df04399c031627cc" class="project-card">
-              <figure class="card-banner">
-                <img src="./images/project-3.png" class="w-100"
-                  alt="A Cassette tape on a mellow apricot background.">
-              </figure>
-              <div class="card-content">
-                <h3 class="h4 card-title">Python Logo's and Drawing</h3>
-                <time class="publish-date" datetime="2022-04">November 2022</time>
+          
+          <article data-role="lead" data-visibility="private" class="project-card" data-category="wellbeing">
+            <div class="card-top-row">
+              <div class="project-icon-badge wellbeing-icon"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M12 2L21 6V11Q21 18 12 22Q3 18 3 11V6ZM8 12L11 15L16 9"/></svg>
               </div>
-            </a>
-          </li>
+              <span class="project-domain-pill">Digital Wellbeing</span>
+            </div>
+            <div class="stage">Confidential · Discontinued</div><h3 class="project-card-title">Enforcer</h3>
+            <span class="team-role">Development team lead</span>
+            <p class="project-card-desc">
+              Parental device management app featuring app and site blocking via native Kotlin services, live child location on Google Maps, and Cloud Function billing.
+            </p>
+            <div class="project-card-features">
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Native Kotlin accessibility blocking hook</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Real-time live GPS tracking</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Subscription management with Node.js Cloud Functions</span>
+            </div>
+            <div class="integrations"><strong>Integrations</strong><p>Deep links · Google Sign-In · Push notifications</p></div>
+            <div class="project-card-tags">
+              <span class="tech-badge">Node.js</span>
+              <span class="tech-badge">Cloud Functions</span>
+              
+              <span class="tech-badge">Flutter</span>
+              <span class="tech-badge">Kotlin</span>
+              <span class="tech-badge">Google Maps</span>
+              <span class="tech-badge">Firebase</span>
+            </div>
+          <template class="contribution"><h3>My role</h3><p>I led the development team and met with the client to define requirements for the parental controls. I built the app from scratch and reviewed code. I also resolved Google Play and App Store rejections and handled production fixes and maintenance.</p></template>
+          </article>
 
-          <li>
-            <a href="https://github.com/Shivanchu/Rock-Paper-Scissor/tree/2913ad58db45250e2f9c896f632daf460a161127" class="project-card">
-              <figure class="card-banner">
-                <img src="./images/project-4.png" class="w-100"
-                  alt="Blue digital watch on a dark liver background.">
-              </figure>
-              <div class="card-content">
-                <h3 class="h4 card-title">Rock-Paper-Scissor in Python</h3>
-                <time class="publish-date" datetime="2022-04">October 2022</time>
+          
+          <article data-role="lead" data-visibility="private" class="project-card" data-category="wellbeing">
+            <div class="card-top-row">
+              <div class="project-icon-badge wellbeing-icon"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M5 10H19V21H5ZM8 10V7A4 4 0 0 1 16 7V10M12 14V17"/></svg>
               </div>
-            </a>
-          </li>
+              <span class="project-domain-pill">Focus &amp; Wellbeing</span>
+            </div>
+            <div class="stage">Confidential · Discontinued</div><h3 class="project-card-title">MORX (Mindlock)</h3>
+            <span class="team-role">Development team lead</span>
+            <p class="project-card-desc">
+              Digital detox app with full-block, scheduled lock, and focus modes with local Hive persistence and subscriptions.
+            </p>
+            <div class="project-card-features">
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Scheduled lock, focus &amp; full blackout modes</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Local storage with Hive</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Subscription billing with Node.js Cloud Functions</span>
+            </div>
+            <div class="integrations"><strong>Integrations</strong><p>Google Ads · AppsFlyer · Deep links · Google Sign-In · Push notifications</p></div>
+            <div class="project-card-tags">
+              <span class="tech-badge">Node.js</span>
+              
+              <span class="tech-badge">Flutter</span>
+              <span class="tech-badge">Hive DB</span>
+              <span class="tech-badge">Cloud Functions</span>
+            </div>
+          <template class="contribution"><h3>My role</h3><p>I led the development team, gathered requirements in client meetings and used them to estimate and plan the work. I built the app from scratch and reviewed code. I also resolved Google Play and App Store rejections and handled production fixes and maintenance.</p></template>
+          </article>
 
-          <li>
-            <a href="https://github.com/Shivanchu/Graphic-Design/tree/65ed22adab038de90e073e35284ff51e2844f558" class="project-card">
-              <figure class="card-banner">
-                <img src="./images/project-5.png" class="w-100"
-                  alt="On a dark liver background, Airport luggage car carrying a luggage.">
-              </figure>
-              <div class="card-content">
-                <h3 class="h4 card-title">Graphic Design's</h3>
-                <time class="publish-date" datetime="2022-04">April 2022</time>
+          
+          <article data-role="lead" data-visibility="public" class="project-card" data-category="ai">
+            <div class="card-top-row">
+              <div class="project-icon-badge ai-icon"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 10V14M7 6V18M12 2V22M17 7V17M21 10V14"/></svg>
               </div>
-            </a>
-          </li>
+              <span class="project-domain-pill">AI &bull; Voice Engine</span>
+            </div>
+            <div class="stage">Published · Sole Flutter developer</div><h3 class="project-card-title">Cashira Smart Calendar</h3>
+            <span class="team-role">Development team lead</span>
+            <p class="project-card-desc">
+              Intelligent scheduling assistant leveraging ChatGPT API for natural language and Vapi AI for real-time conversational voice calls.
+            </p>
+            <div class="project-card-features">
+              <span><ion-icon aria-hidden="true">✓</ion-icon> ChatGPT API conversational event parsing</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Vapi AI real-time voice streaming</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Automated calendar event dispatch</span>
+            </div>
+            <div class="integrations"><strong>Integrations</strong><p>Firebase Analytics · Firebase Crashlytics · Deep links · Google Sign-In · Push notifications</p></div>
+            <div class="project-card-tags">
+              <span class="tech-badge">Flutter</span>
+              <span class="tech-badge">ChatGPT API</span>
+              <span class="tech-badge">Vapi AI</span>
+            </div>
+          <div class="stores"><a href="https://play.google.com/store/apps/details?id=com.cashira.cashira" target="_blank" rel="noopener noreferrer" aria-label="Cashira Smart Calendar on Google Play">Google Play <span aria-hidden="true">→</span></a><a href="https://apps.apple.com/in/app/cashira-smart-calendar/id6749051251" target="_blank" rel="noopener noreferrer" aria-label="Cashira Smart Calendar on App Store">App Store <span aria-hidden="true">→</span></a></div><template class="contribution"><h3>My role</h3><p>I led the team and was the sole Flutter developer. I gathered client requirements, estimated and planned the work, and made the app architecture decisions. I built the app from scratch and reviewed code. I also resolved Google Play and App Store rejections and handled production fixes and maintenance.</p></template>
+          </article>
 
-          <li>
-            <a href="https://github.com/Shivanchu/Tik-Tac-Toe-Python-Project/tree/dae0ea122288ce2cbf616ba7e3a9ca3e2a98d177" class="project-card">
-              <figure class="card-banner">
-                <img src="./images/project-6.png" class="w-100"
-                  alt="On a yellow background, a digital watch and a glass.">
-              </figure>
-              <div class="card-content">
-                <h3 class="h4 card-title">Tic-Tak-Toe in Python</h3>
-                <time class="publish-date" datetime="2022-04">October 2021</time>
+          
+          <article data-visibility="private" class="project-card" data-category="ai">
+            <div class="card-top-row">
+              <div class="project-icon-badge mobility-icon"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 18V11L6 5H18L21 11V18ZM3 11H21M6 15H8M16 15H18M5 18V21M19 18V21"/></svg>
               </div>
-            </a>
-          </li>
+              <span class="project-domain-pill">Mobility &amp; Transit</span>
+            </div>
+            <div class="stage">Confidential · Internal</div><h3 class="project-card-title">Qwiker Taxi (Customer App)</h3>
+            <p class="project-card-desc">
+              On-demand ride booking with live driver tracking on Google Maps, automatic route calculation, and Stripe payment gateway.
+            </p>
+            <div class="project-card-features">
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Google Maps API live vehicle navigation</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Seamless Stripe payment flow</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Firebase sign-in</span>
+            </div>
+            <div class="integrations"><strong>Integrations</strong><p>Push notifications</p></div>
+            <div class="project-card-tags">
+              <span class="tech-badge">Flutter</span>
+              <span class="tech-badge">Google Maps</span>
+              <span class="tech-badge">Stripe</span>
+              <span class="tech-badge">Firebase</span>
+            </div>
+          <template class="contribution"><h3>My role</h3><p>I built the app from scratch and reviewed code. I also resolved Google Play and App Store rejections and handled production fixes and maintenance.</p></template>
+          </article>
 
-          <li>
-            <a href="https://github.com/Shivanchu/Snake-Game-Python-Project/tree/69f8801f5cf5a06b8ab82272693c0bea48075997" class="project-card">
-              <figure class="card-banner">
-                <img src="./images/project-7.png" class="w-100"
-                  alt="A fujifilm instant camera on a dark electric blue background.">
-              </figure>
-              <div class="card-content">
-                <h3 class="h4 card-title">Snake Game In Python</h3>
-                <time class="publish-date" datetime="2022-04">May 2022</time>
+          
+          <article data-role="lead" data-visibility="public" class="project-card" data-category="ecommerce">
+            <div class="card-top-row">
+              <div class="project-icon-badge ecommerce-icon"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M4 7H20L21 21H3ZM8 10V6A4 4 0 0 1 16 6V10"/></svg>
               </div>
-            </a>
-          </li>
+              <span class="project-domain-pill">E-Commerce</span>
+            </div>
+            <div class="stage">Published · Sole Flutter developer</div><h3 class="project-card-title">Vankazo</h3>
+            <span class="team-role">Development team lead</span>
+            <p class="project-card-desc">
+              I built catalog filters and integrated PayPal, Stripe and Klarna for checkout in this product sampling and shopping app.
+            </p>
+            <div class="project-card-features">
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Instant catalog search and multi-filtering</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Facebook and TikTok event tracking for Android and iOS</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Checkout with PayPal, Stripe and Klarna</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Native Meta Ads integration</span>
+            </div>
+            <div class="integrations"><strong>Integrations</strong><p>Firebase Analytics · Firebase Crashlytics · Deep links · Google Sign-In · Push notifications</p></div>
+            <div class="project-card-tags">
+              <span class="tech-badge">PayPal</span>
+              <span class="tech-badge">Klarna</span>
+              <span class="tech-badge">Kotlin</span>
+              <span class="tech-badge">Swift</span>
+              
+              <span class="tech-badge">Flutter</span>
+              <span class="tech-badge">REST APIs</span>
+              <span class="tech-badge">Stripe</span>
+            </div>
+          <div class="stores"><a href="https://play.google.com/store/apps/details?id=com.vankazo.vankazo" target="_blank" rel="noopener noreferrer" aria-label="Vankazo on Google Play">Google Play <span aria-hidden="true">→</span></a><a href="https://apps.apple.com/app/id6744322597" target="_blank" rel="noopener noreferrer" aria-label="Vankazo on App Store">App Store <span aria-hidden="true">→</span></a></div><template class="contribution"><h3>My role</h3><p>I led the team and was the sole Flutter developer. I met with the client to gather requirements and made the app architecture decisions. I built the app from scratch and reviewed code. I also resolved Google Play and App Store rejections and handled production fixes and maintenance.</p></template>
+          </article>
 
-          <li id="button">  
-            <a href="https://github.com/Shivanchu"><button class="btn btn-primary">Check Out More Project's</button></a>
-          </li>
-        </ul>
-
-      </section>
-
-
-
-
-
-      <!-- 
-        - #CONTACT
-      -->
-
-      <section class="contact" id="contact">
-
-        <div class="contact-content section-content">
-
-          <p class="section-subtitle">Contact</p>
-
-          <h2 class="h3 section-title">Have You Any Project? Please Drop a Message</h2>
-
-          <p class="section-text">
-            Get in touch and let me know how I can help. Fill out the form and i’ll be in touch as soon as possible.
-          </p>
-
-          <ul class="contact-list">
-
-            <li class="contact-list-item">
-
-              <div class="contact-item-icon">
-                <ion-icon name="location-outline"></ion-icon>
+          
+          <article data-visibility="public" class="project-card" data-category="edtech">
+            <div class="card-top-row">
+              <div class="project-icon-badge edtech-icon"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M9 3H15V9H21V15H15V21H9V15H3V9H9Z"/></svg>
               </div>
+              <span class="project-domain-pill">Healthcare</span>
+            </div>
+            <div class="stage">Published · Sole Flutter developer</div><h3 class="project-card-title">HTC Santé</h3>
+            <p class="project-card-desc">
+              A health and wellness app for booking appointments, following progress and accessing personalized programs.
+            </p>
+            <div class="project-card-features">
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Doctor and service appointment slots</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Direct RESTful API health record fetch</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Stripe payment authorization</span>
+            </div>
+            <div class="integrations"><strong>Integrations</strong><p>Firebase Analytics · Firebase Crashlytics · Push notifications</p></div>
+            <div class="project-card-tags">
+              <span class="tech-badge">Flutter</span>
+              <span class="tech-badge">REST APIs</span>
+              <span class="tech-badge">Stripe</span>
+            </div>
+          <div class="stores"><a href="https://play.google.com/store/apps/details?id=com.htcsante.htcsante" target="_blank" rel="noopener noreferrer" aria-label="HTC Santé on Google Play">Google Play <span aria-hidden="true">→</span></a><a href="https://apps.apple.com/app/id6742103810" target="_blank" rel="noopener noreferrer" aria-label="HTC Santé on App Store">App Store <span aria-hidden="true">→</span></a></div><template class="contribution"><h3>My role</h3><p>I built the app from scratch and reviewed code. I also resolved Google Play and App Store rejections and handled production fixes and maintenance.</p></template>
+          </article>
 
-              <div class="wrapper">
-                <h3 class="h4 contact-item-title">Address:</h3>
-
-                <address class="contact-info">
-                  Amrit Vihar, Ludhiana, Punjab - 141007 , India
-                </address>
+          
+          <article data-visibility="private" class="project-card" data-category="ecommerce">
+            <div class="card-top-row">
+              <div class="project-icon-badge ecommerce-icon"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M12 12C-5 10 7 -3 12 8C17 -3 29 10 12 12C29 14 17 27 12 16C7 27 -5 14 12 12Z"/></svg>
               </div>
+              <span class="project-domain-pill">Quick-Commerce</span>
+            </div>
+            <div class="stage">Confidential · Internal</div><h3 class="project-card-title">Flower Delivery</h3>
+            <p class="project-card-desc">
+              Same-day delivery floral ordering app engineered with an offline-first SQLite local cart that syncs when network connectivity resumes.
+            </p>
+            <div class="project-card-features">
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Offline-first SQLite local cart storage</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Immediate checkout with Stripe SDK</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Live delivery status dispatch</span>
+            </div>
+            <div class="integrations"><strong>Integrations</strong><p>Push notifications</p></div>
+            <div class="project-card-tags">
+              <span class="tech-badge">Flutter</span>
+              <span class="tech-badge">SQLite</span>
+              <span class="tech-badge">Stripe</span>
+            </div>
+          <template class="contribution"><h3>My role</h3><p>I built the app from scratch and reviewed code. I also resolved Google Play and App Store rejections and handled production fixes and maintenance.</p></template>
+          </article>
 
-            </li>
-
-            <li class="contact-list-item">
-
-              <div class="contact-item-icon">
-                <ion-icon name="call-outline"></ion-icon>
+          
+          <article data-visibility="private" class="project-card" data-category="edtech">
+            <div class="card-top-row">
+              <div class="project-icon-badge edtech-icon"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 4H21V17H3ZM8 21H16M12 17V21M9 8L15 11L9 14Z"/></svg>
               </div>
+              <span class="project-domain-pill">Fitness</span>
+            </div>
+            <div class="stage">Confidential · Internal</div><h3 class="project-card-title">X Adaptor</h3>
+            <p class="project-card-desc">
+              Gym training companion with in-app workout video streaming, exercise routines catalog, and Firebase authentication.
+            </p>
+            <div class="project-card-features">
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Smooth HD video streaming player</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Firebase Auth user profile sync</span>
+              <span><ion-icon aria-hidden="true">✓</ion-icon> Daily workout tracking sets</span>
+            </div>
+            <div class="integrations"><strong>Integrations</strong><p>Push notifications</p></div>
+            <div class="project-card-tags">
+              <span class="tech-badge">Flutter</span>
+              <span class="tech-badge">Video Player</span>
+              <span class="tech-badge">Firebase</span>
+            </div>
+          <template class="contribution"><h3>My role</h3><p>I built the app from scratch and reviewed code. I also resolved Google Play and App Store rejections and handled production fixes and maintenance.</p></template>
+          </article>
+<article class="project-card" hidden data-category="mobility" data-visibility="public">
+<h3>CarO2</h3><template class="contribution"><p>I built one Android and iOS app with separate workflows for customers, service providers and admins.</p></template>
+<div class="project-card-features"><span>Vehicle diagnostics</span><span>Repairs</span><span>Towing</span></div>
+<div class="integrations"><strong>Payments</strong><p>Customers can switch between cash and Stripe until they confirm the request.</p></div><div class="project-card-tags"><span class="tech-badge">Live tracking</span><span class="tech-badge">Live chat</span><span class="tech-badge">Stripe</span></div><span class="stage">Published on Android and iOS</span><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.app.car02" target="_blank" rel="noopener noreferrer" aria-label="CarO2 on Google Play">Google Play →</a><a href="https://apps.apple.com/app/id6762609155" target="_blank" rel="noopener noreferrer" aria-label="CarO2 on App Store">App Store →</a></div></article>
 
-              <div class="wrapper">
-                <h3 class="h4 contact-item-title">Phone:</h3>
 
-                <a href="tel:9914653675" class="contact-info">+91 9914653675</a>
-              </div>
+        </div>
+        </details>
+      </div>
+    </section>
 
-            </li>
+    <!-- ==================== SKILLS & ARCHITECTURE ==================== -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-pill"><ion-icon aria-hidden="true">✦</ion-icon> Engineering tools</span>
+          <h2 class="section-title">Skills in practice</h2>
+          <p class="section-subtitle">Select a technology to explore examples. Open a project to read its case study.</p>
+        </div>
 
-            <li class="contact-list-item">
-
-              <div class="contact-item-icon">
-                <ion-icon name="mail-outline"></ion-icon>
-              </div>
-
-              <div class="wrapper">
-                <h3 class="h4 contact-item-title">Email:</h3>
-
-                <a href="mailto:officialsourav2304@gmail.com" class="contact-info">officialsourav2304@gmail.com</a>
-              </div>
-
-            </li>
-
-            <li>
-              <ul class="contac-social-list">
-
-                <li>
-                  <a href="https://www.facebook.com/souravarora2304?mibextid=ZbWKwL" class="contact-social-link">
-                    <div class="tooltip">Facebook</div>
-
-                    <ion-icon name="logo-facebook"></ion-icon>
-                  </a>
-                </li>
-
-                <li>
-                  <a href="mailto:officialsourav2304@gmail.com" class="contact-social-link">
-                    <div class="tooltip">GMail</div>
-
-                    <ion-icon name="mail-outline"></ion-icon>
-                  </a>
-                </li>
-
-                <li>
-                  <a href="https://wa.me/919914653675" class="contact-social-link">
-                    <div class="tooltip">WhatsApp</div>
-
-                    <ion-icon name="logo-whatsapp"></ion-icon>
-                  </a>
-                </li>
-
-                <li>
-                  <a href="https://instagram.com/sourav_arora04?igshid=ZDdkNTZiNTM=" class="contact-social-link">
-                    <div class="tooltip">Instagram</div>
-
-                    <ion-icon name="logo-instagram"></ion-icon>
-                  </a>
-                </li>
-
+        <div id="stack"></div>
+        <section class="flutter-depth" aria-labelledby="flutter-heading">
+          <h3 id="flutter-heading">Advanced Flutter development</h3>
+          <div class="depth-grid">
+            <details open>
+              <summary>Offline &amp; background work</summary>
+              <ul>
+                <li>Offline-first architecture and background synchronization</li>
+                <li>Background services and Dart isolates</li>
               </ul>
-            </li>
+            </details>
+            <details open>
+              <summary>Device features</summary>
+              <ul>
+                <li>Biometric authentication</li>
+                <li>QR code and barcode scanning</li>
+                <li>Google Maps and live location tracking</li>
+              </ul>
+            </details>
+            <details open>
+              <summary>Localization &amp; purchases</summary>
+              <ul>
+                <li>Multilingual interfaces and right-to-left (RTL) layouts</li>
+                <li>In-app subscriptions and purchases</li>
+              </ul>
+            </details>
+            <details open>
+              <summary>Testing &amp; performance</summary>
+              <ul>
+                <li>Unit, widget and integration testing</li>
+                <li>App performance and memory optimization</li>
+              </ul>
+            </details>
+          </div>
+        </section>
+        <div class="skills-grid">
 
-          </ul>
+          
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="skill-cat-icon"><ion-icon aria-hidden="true">‹/›</ion-icon></div>
+              <h3 class="skill-cat-title">Core Languages</h3>
+            </div>
+            <div class="skill-pills-wrap">
+              <span class="skill-pill primary">Dart</span>
+              <span class="skill-pill primary">Kotlin</span>
+              <span class="skill-pill">Swift</span>
+              <span class="skill-pill">Java</span>
+            </div>
+          </div>
+
+          
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="skill-cat-icon"><svg class="mark" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 19h4"/></g></svg></div>
+              <h3 class="skill-cat-title">Mobile SDKs</h3>
+            </div>
+            <div class="skill-pills-wrap">
+              <span class="skill-pill primary">Flutter 3.x</span>
+              <span class="skill-pill primary">Impeller Engine</span>
+              <span class="skill-pill">Android SDK</span>
+              <span class="skill-pill">iOS SDK</span>
+            </div>
+          </div>
+
+          
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="skill-cat-icon"><ion-icon aria-hidden="true">✦</ion-icon></div>
+              <h3 class="skill-cat-title">State &amp; Architecture</h3>
+            </div>
+            <div class="skill-pills-wrap">
+              <span class="skill-pill primary">BLoC / Cubit</span>
+              <span class="skill-pill primary">Riverpod</span>
+              <span class="skill-pill primary">GetX</span>
+              <span class="skill-pill">Provider</span>
+              <span class="skill-pill">Clean Architecture</span>
+              <span class="skill-pill">MVVM</span>
+            </div>
+          </div>
+
+          
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="skill-cat-icon"><ion-icon aria-hidden="true">✦</ion-icon></div>
+              <h3 class="skill-cat-title">Backend &amp; data</h3>
+            </div>
+            <h4 class="data-label">Server & APIs</h4><div class="skill-pills-wrap"><span class="skill-pill">Node.js</span><span class="skill-pill">NestJS</span><span class="skill-pill">Express.js</span><span class="skill-pill">REST APIs</span><span class="skill-pill">WebSockets</span></div>
+<h4 class="data-label">Databases & caching</h4><div class="skill-pills-wrap"><span class="skill-pill">MySQL</span><span class="skill-pill">PostgreSQL</span><span class="skill-pill">Redis</span><span class="skill-pill">SQLite</span><span class="skill-pill">Hive DB</span></div>
+<h4 class="data-label">Firebase</h4><div class="skill-pills-wrap"><span class="skill-pill">Cloud Firestore</span><span class="skill-pill">Cloud Functions</span></div>
+          </div>
+
+          
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="skill-cat-icon"><ion-icon aria-hidden="true">▤</ion-icon></div>
+              <h3 class="skill-cat-title">Payments &amp; Monetization</h3>
+            </div>
+            <div class="skill-pills-wrap">
+              <span class="skill-pill primary">Stripe SDK</span>
+              <span class="skill-pill primary">In-App Purchases</span>
+              <span class="skill-pill">Razorpay</span>
+              <span class="skill-pill">PayU</span>
+              <span class="skill-pill">PayPal</span><span class="skill-pill">Klarna</span>
+              <span class="skill-pill">Google Pay</span>
+              <span class="skill-pill">Apple Pay</span>
+            </div>
+          </div>
+
+          
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="skill-cat-icon"><ion-icon aria-hidden="true">✦</ion-icon></div>
+              <h3 class="skill-cat-title">APIs &amp; Native Bridge</h3>
+            </div>
+            <div class="skill-pills-wrap">
+              <span class="skill-pill primary">Native MethodChannels</span>
+              <span class="skill-pill primary">Google Maps SDK</span>
+              <span class="skill-pill">ChatGPT API</span>
+              <span class="skill-pill">Vapi AI</span>
+              <span class="skill-pill">Camera &amp; Sensors</span>
+            </div>
+          </div>
+
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="skill-cat-icon"><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13h5l3-9 4 16 3-7h3"/></svg></div>
+              <h3 class="skill-cat-title">Analytics &amp; stability</h3>
+            </div>
+            <div class="skill-pills-wrap">
+              <span class="skill-pill primary">Firebase Analytics</span>
+              <span class="skill-pill primary">Firebase Crashlytics</span>
+            </div>
+            <p class="skill-example">I use Crashlytics to investigate crashes, including issues involving third-party SDKs.</p>
+          </div>
+
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="skill-cat-icon"><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h5l12-6v16L8 14H3zM8 10v4l2 6H6l-2-6"/></svg></div>
+              <h3 class="skill-cat-title">Ads &amp; attribution</h3>
+            </div>
+            <div class="skill-pills-wrap">
+              <span class="skill-pill primary">Google Ads</span>
+              <span class="skill-pill primary">AppsFlyer</span>
+              <span class="skill-pill">Meta Ads</span>
+              <span class="skill-pill">Facebook App Events</span>
+              <span class="skill-pill">TikTok App Events</span>
+            </div>
+          </div>
+
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="skill-cat-icon"><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v4l-3 4h18l-3-4V9a6 6 0 0 0-6-6M10 20q2 3 4 0"/></svg></div>
+              <h3 class="skill-cat-title">Sign-in, links &amp; notifications</h3>
+            </div>
+            <div class="skill-pills-wrap">
+              <span class="skill-pill primary">Facebook Login</span>
+              <span class="skill-pill primary">Google Sign-In</span>
+              <span class="skill-pill">Deep Linking</span>
+              <span class="skill-pill">Universal Links</span>
+              <span class="skill-pill">Push Notifications (FCM / APNs)</span>
+            </div>
+          </div>
+
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="skill-cat-icon"><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 6L1 12L7 18M17 6L23 12L17 18M14 3L10 21"/></svg></div>
+              <h3 class="skill-cat-title">Development &amp; API testing</h3>
+            </div>
+            <div class="skill-pills-wrap">
+              <span class="skill-pill primary">Android Studio</span>
+              <span class="skill-pill primary">Xcode</span>
+              <span class="skill-pill">Postman</span>
+              <span class="skill-pill">Swagger</span>
+            </div>
+          </div>
+
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="skill-cat-icon"><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4H21V16H12L6 21V16H3ZM7 8H17M7 12H13"/></svg></div>
+              <h3 class="skill-cat-title">Design &amp; collaboration</h3>
+            </div>
+            <div class="skill-pills-wrap">
+              <span class="skill-pill primary">GitHub</span>
+              <span class="skill-pill primary">Figma</span>
+              <span class="skill-pill">Jira</span>
+            </div>
+          </div>
+
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="skill-cat-icon"><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V3M7 8L12 3L17 8M3 14V21H21V14"/></svg></div>
+              <h3 class="skill-cat-title">App distribution &amp; signing</h3>
+            </div>
+            <div class="skill-pills-wrap">
+              <span class="skill-pill primary">Google Play Console</span>
+              <span class="skill-pill primary">App Store Connect</span>
+              <span class="skill-pill">TestFlight</span>
+              <span class="skill-pill">App signing</span>
+              <span class="skill-pill">Certificates</span>
+              <span class="skill-pill">Provisioning profiles</span>
+            </div>
+            <p class="skill-example">I published updates for Vankazo, Cashira and HTC Santé, and distributed internal test builds for Empower Loans.</p>
+          </div>
 
         </div>
+      </div>
+    </section>
 
-        <form action="" class="contact-form">
+    <!-- ==================== CAREER EXPERIENCE ==================== -->
+    <section class="experience-section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-pill"><ion-icon aria-hidden="true">◷</ion-icon> Track Record</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="section-subtitle">
+            I’ve worked with clients in Germany, Canada, the United States, the United Kingdom, the UAE, Saudi Arabia, India and Pakistan.
+          </p>
+        </div>
 
-          <div class="form-wrapper">
+        <div class="timeline-container">
 
-            <label for="name" class="form-label">Name</label>
-
-            <div class="input-wrapper">
-
-              <input type="text" name="name" id="name" required placeholder="e.g Saurav" class="input-field">
-
-              <ion-icon name="person-circle"></ion-icon>
-
+          <!-- Job 1 -->
+          <div class="timeline-card">
+            <div class="timeline-meta-col">
+              <span class="timeline-role-tag current">Current Role</span>
+              <div class="timeline-period">June 2026 – Present</div>
+              <div class="timeline-location">
+                <ion-icon aria-hidden="true">⌖</ion-icon> Ludhiana, Punjab
+              </div>
             </div>
-
+            <div class="timeline-content-col">
+              <div class="timeline-header-row">
+                <div>
+                  <h3 class="timeline-role-title">Flutter Developer</h3>
+                  <h4 class="timeline-company-name">Credifin, Ludhiana</h4>
+                </div>
+                <span class="sole-dev-chip">Sole Flutter Developer</span>
+              </div>
+              <p class="timeline-desc">
+                I lead the Empower Loans development team and handle all Flutter development for the employee, customer and dealer workflows. It’s currently in development and internal testing.
+              </p>
+              <ul class="timeline-bullets"><li>I gather requirements in client meetings, estimate the work and plan development.</li><li>I built home screen widgets and quick links using Kotlin for Android and Swift for iOS.</li><li>I work with backend and business teams to design role-specific workflows.</li></ul>
+              <div class="case-tags-group">
+                <span class="tech-badge">Flutter</span>
+                <span class="tech-badge">Dart</span>
+                <span class="tech-badge">BLoC</span>
+                <span class="tech-badge">REST APIs</span>
+                <span class="tech-badge">Kotlin</span>
+              <span class="tech-badge">Swift</span>
+              <span class="tech-badge">Role-Based Access</span>
+              </div>
+            </div>
           </div>
 
-          <div class="form-wrapper">
-
-            <label for="email" class="form-label">Email</label>
-
-            <div class="input-wrapper">
-
-              <input type="email" name="email" id="email" required placeholder="e.g saurav@gmail.com"
-                class="input-field">
-
-              <ion-icon name="mail"></ion-icon>
-
+          <!-- Job 2 -->
+          <div class="timeline-card">
+            <div class="timeline-meta-col">
+              <span class="timeline-role-tag past">Full-Time</span>
+              <div class="timeline-period">Feb 2025 – May 2026</div>
+              <div class="timeline-location">
+                <ion-icon aria-hidden="true">⌖</ion-icon> Mohali, Punjab
+              </div>
             </div>
-
+            <div class="timeline-content-col">
+              <div class="timeline-header-row">
+                <div>
+                  <h3 class="timeline-role-title">Junior Flutter Developer</h3>
+                  <h4 class="timeline-company-name">Canws Technologies, Mohali</h4>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                I worked on healthcare, shopping and AI apps, and built CarO2, a vehicle service marketplace for Android and iOS.
+              </p>
+              <ul class="timeline-bullets">
+                <li>Engineered clean REST API repository integrations and secure Stripe payment processing flows.</li>
+                <li>Built reusable UI widget components, implemented Firebase Cloud Messaging, and resolved production performance bottlenecks.</li>
+              </ul>
+              <div class="case-tags-group">
+                <span class="tech-badge">Flutter</span>
+                <span class="tech-badge">REST APIs</span>
+                <span class="tech-badge">Stripe SDK</span>
+                <span class="tech-badge">Firebase</span>
+              </div>
+            </div>
           </div>
 
-          <div class="form-wrapper">
-
-            <label for="phone" class="form-label">Phone</label>
-
-            <div class="input-wrapper">
-
-              <input type="tel" name="phone" id="phone" required placeholder="Phone Number" class="input-field">
-
-              <ion-icon name="call"></ion-icon>
-
+          <!-- Job 3 -->
+          <div class="timeline-card">
+            <div class="timeline-meta-col">
+              <span class="timeline-role-tag past">Full-Time</span>
+              <div class="timeline-period">Jun 2024 – Dec 2024</div>
+              <div class="timeline-location">
+                <ion-icon aria-hidden="true">⌖</ion-icon> Mohali, Punjab
+              </div>
             </div>
-
+            <div class="timeline-content-col">
+              <div class="timeline-header-row">
+                <div>
+                  <h3 class="timeline-role-title">Flutter Developer</h3>
+                  <h4 class="timeline-company-name">GSquare Web Technology Pvt. Ltd., Mohali</h4>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Engineered core modules for authentication, live geolocation tracking, and offline persistence.
+              </p>
+              <ul class="timeline-bullets">
+                <li>Implemented Google Maps API with real-time location streaming and vehicle pin animation for mobility apps.</li>
+                <li>Integrated Stripe and PayPal gateways and utilized Firebase Firestore &amp; SQLite for local persistence.</li>
+              </ul>
+              <div class="case-tags-group">
+                <span class="tech-badge">Flutter</span>
+                <span class="tech-badge">Firebase Auth</span>
+                <span class="tech-badge">Google Maps API</span>
+                <span class="tech-badge">SQLite</span>
+              </div>
+            </div>
           </div>
 
-          <div class="form-wrapper">
+        </div>
+      </div>
+    </section>
 
-            <label for="message" class="form-label">Message</label>
+    <!-- ==================== EDUCATION ==================== -->
+    <section class="education-section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-pill"><ion-icon aria-hidden="true">◇</ion-icon> Academic Pedigree</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">
+            Formal foundation in Computer Applications, Software Architecture, and Applied Machine Learning.
+          </p>
+        </div>
 
-            <div class="input-wrapper">
+        <div class="education-grid">
 
-              <textarea name="message" id="message" required placeholder="Write message..."
-                class="input-field"></textarea>
-
-              <ion-icon name="chatbubbles"></ion-icon>
-
+          <div class="edu-card highlighted">
+            <div class="edu-year-row">
+              <span class="edu-year">2025 – 2027 (Pursuing)</span>
+              <span class="edu-grade-badge">CGPA: 9.0 / 10</span>
             </div>
-
+            <h3 class="edu-degree">Master of Computer Applications (MCA)</h3>
+            <h4 class="edu-institution">Chandigarh University, Mohali</h4>
+            <p class="edu-details">
+              Specialization in <strong>Artificial Intelligence &amp; Machine Learning (AI &amp; ML)</strong>.
+            </p>
           </div>
 
-          <button type="submit" class="btn btn-primary">Send</button>
+          <div class="edu-card">
+            <div class="edu-year-row">
+              <span class="edu-year">2021 – 2024</span>
+              <span class="edu-grade-badge">CGPA: 8.22 / 10</span>
+            </div>
+            <h3 class="edu-degree">Bachelor of Computer Applications (BCA)</h3>
+            <h4 class="edu-institution">PCTE Group of Institutes, Ludhiana</h4>
+            <p class="edu-details">
+              Graduated with First Division Honors in Computer Applications and Software Development.
+            </p>
+          </div>
 
-        </form>
+          <div class="edu-card">
+            <div class="edu-year-row">
+              <span class="edu-year">2021</span>
+              <span class="edu-grade-badge">Score: 88%</span>
+            </div>
+            <h3 class="edu-degree">Class XII, Commerce</h3>
+            <h4 class="edu-institution">Sawan Public Senior Secondary School, Ludhiana</h4>
+            <p class="edu-details">
+              Commerce with Mathematics.
+            </p>
+          </div>
 
-      </section>
+          <div class="edu-card">
+            <div class="edu-year-row">
+              <span class="edu-year">2019</span>
+              <span class="edu-grade-badge">Score: 81.38%</span>
+            </div>
+            <h3 class="edu-degree">Class X</h3>
+            <h4 class="edu-institution">K.D. Public School, Ludhiana</h4>
+            <p class="edu-details">
+              Secondary Education with distinction in Mathematics and Science.
+            </p>
+          </div>
 
-    </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-pill"><ion-icon aria-hidden="true">✦</ion-icon> Let's Connect</span>
+          <h2 class="section-title">Let’s discuss a <span class="gradient-text">role or project</span></h2>
+          <p class="section-subtitle">
+            I’m open to full-time roles, including remote jobs with international teams. I also take on freelance projects, contract work and technical consulting.
+          </p>
+        </div>
+
+        <div class="contact-layout-grid">
+
+          <!-- Contact Cards -->
+          <div class="contact-info-cards">
+            <div class="contact-info-card">
+              <div class="contact-icon-box"><svg class="mark" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><g fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M3 6l9 7 9-7"/></g></svg></div>
+              <div>
+                <span class="contact-card-label">Email Directly</span>
+                <a href="mailto:officialsourav2304@gmail.com" class="contact-card-val">officialsourav2304@gmail.com</a><button class="copy-address" data-copy="officialsourav2304@gmail.com">Copy email</button>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <a class="contact-icon-box" aria-label="WhatsApp" href="https://wa.me/919914653675"><svg class="mark" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill="none" stroke="currentColor" stroke-width="1.9" d="M2 22l1.5-5A10 10 0 1 1 7 20.5Z"/><path d="M8 6.6c-.7 0-1.7 1.3-1.7 2.5 0 2.9 4.7 8.1 8.8 8.1 1.2 0 2.7-1 2.6-2.5l-3.1-1.5-1.4 1.4q-2.7-1.2-4-3.9l1.2-1.3-1.3-2.8Z"/></svg></a>
+              <div>
+                <span class="contact-card-label">Direct Phone &amp; WhatsApp</span>
+                <a href="tel:+919914653675" class="contact-card-val">+91 99146-53675</a>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-icon-box"><svg class="mark" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M4 1H20Q23 1 23 4V20Q23 23 20 23H4Q1 23 1 20V4Q1 1 4 1ZM4.5 9H8V20H4.5ZM6.25 4a1.9 1.9 0 1 1 -.01 0ZM10 9H13.3V10.5C15 7.5 20.5 7.8 20.5 13.2V20H17V14C17 11 13.5 11 13.5 14V20H10Z"/></svg></div>
+              <div>
+                <span class="contact-card-label">LinkedIn Profile</span>
+                <a href="https://www.linkedin.com/in/saurav-arora-7b3569241" target="_blank" rel="noopener" class="contact-card-val">
+                  View profile &rarr;
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-icon-box"><svg class="mark" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .6a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.16c-3.24.7-3.92-1.37-3.92-1.37-.53-1.35-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.03 1.78 2.72 1.27 3.38.97.11-.75.41-1.27.74-1.56-2.58-.29-5.3-1.29-5.3-5.74 0-1.27.46-2.31 1.2-3.13-.12-.3-.52-1.48.12-3.08 0 0 .98-.31 3.2 1.2a11.1 11.1 0 0 1 5.82 0c2.22-1.51 3.2-1.2 3.2-1.2.64 1.6.24 2.78.12 3.08.74.82 1.2 1.86 1.2 3.13 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .6Z"/></svg></div>
+              <div>
+                <span class="contact-card-label">GitHub Repositories</span>
+                <a href="https://github.com/saurav-arora23" target="_blank" rel="noopener" class="contact-card-val">
+                  View repositories &rarr;
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-icon-box"><ion-icon aria-hidden="true">⌖</ion-icon></div>
+              <div>
+                <span class="contact-card-label">Location</span>
+                <p class="contact-card-val">Ludhiana, Punjab, India</p>
+                <p class="relocation">Open to relocation within India and abroad.</p>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-icon-box"><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12H21"/></svg></div>
+              <div><span class="contact-card-label">Languages</span>
+                <p class="contact-card-val">English, Hindi and Punjabi <span class="level">· Fluent</span></p>
+                <p class="contact-card-val">French <span class="level">· Conversational</span></p>
+              </div>
+            </div>
+            <div style="margin-top:10px">
+              <a href="./images/Resume.pdf" download class="btn btn-outline btn-full">
+                <ion-icon aria-hidden="true">⇩</ion-icon> Download Resume (PDF)
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-container">
+            <form action="https://formspree.io/f/mleqdgqd" method="POST" id="contact-form">
+              <h3 style="font-size:1.3rem;font-weight:700;margin-bottom:20px">Send a Direct Message</h3>
+
+              <div class="form-group-row">
+                <div class="form-input-wrap">
+                  <label for="form-name">Your Name *</label>
+                  <input type="text" autocomplete="name" id="form-name" name="name" placeholder="e.g. Rahul Sharma" required>
+                </div>
+                <div class="form-input-wrap">
+                  <label for="form-email">Your Email *</label>
+                  <input type="email" autocomplete="email" id="form-email" name="email" placeholder="e.g. rahul@company.com" required>
+                </div>
+              </div>
+
+              <div class="form-group-row">
+                <div class="form-input-wrap">
+                  <label for="form-phone">Phone / WhatsApp (optional)</label>
+                  <input type="tel" autocomplete="tel" id="form-phone" name="phone" placeholder="+91 98765 43210">
+                </div>
+                <div class="form-input-wrap">
+                  <label for="form-subject">Subject</label>
+                  <select id="form-subject" name="subject">
+                    <option value="FullTime">Full-time role</option>
+                    <option value="InternationalRemote">International remote role</option>
+                    <option value="Freelance">Freelance project</option>
+                    <option value="Contract">Contract project</option>
+                    <option value="Consulting">Technical consulting</option>
+                    <option value="RelocationIndia">Relocation within India</option>
+                    <option value="RelocationAbroad">International relocation</option>
+                    <option value="MobileApp">Mobile app project</option>
+                    <option value="General">General inquiry</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-input-wrap">
+                <label for="form-message">Message *</label>
+                <textarea id="form-message" name="message" rows="5" placeholder="Tell me about the role or project, location and timeline…" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <ion-icon aria-hidden="true">→</ion-icon> Send Message
+              </button>
+            <p id="feedback" role="status" aria-live="polite"></p></form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
   </main>
 
-
-
-
-
-  <!-- 
-    - #FOOTER
-  -->
-
+  <!-- ==================== FOOTER ==================== -->
   <footer class="footer">
-    <div class="container">
-      <p class="copyright">
-        &copy; 2023 <a href="#">Saurav</a>. All rights reserved
-      </p>
+    <div class="container footer-content">
+
+      <div class="footer-brand">
+        <span class="footer-logo">Saurav<span class="gradient-text">.</span></span>
+        <span class="footer-sub">Senior Flutter Developer | Backend Engineer</span>
+      </div>
+
+      <div style="text-align:center">
+        <div style="font-size:0.85rem;color:var(--text-muted)">&copy; <span id="current-year"></span> Saurav. All rights reserved.</div>
+      </div>
+
+      <div class="footer-links-row">
+        <a href="https://www.linkedin.com/in/saurav-arora-7b3569241" target="_blank" rel="noopener" class="footer-social-btn" aria-label="LinkedIn">
+          <svg class="mark" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M4 1H20Q23 1 23 4V20Q23 23 20 23H4Q1 23 1 20V4Q1 1 4 1ZM4.5 9H8V20H4.5ZM6.25 4a1.9 1.9 0 1 1 -.01 0ZM10 9H13.3V10.5C15 7.5 20.5 7.8 20.5 13.2V20H17V14C17 11 13.5 11 13.5 14V20H10Z"/></svg>
+        </a>
+        <a href="https://github.com/saurav-arora23" target="_blank" rel="noopener" class="footer-social-btn" aria-label="GitHub">
+          <svg class="mark" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .6a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.16c-3.24.7-3.92-1.37-3.92-1.37-.53-1.35-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.03 1.78 2.72 1.27 3.38.97.11-.75.41-1.27.74-1.56-2.58-.29-5.3-1.29-5.3-5.74 0-1.27.46-2.31 1.2-3.13-.12-.3-.52-1.48.12-3.08 0 0 .98-.31 3.2 1.2a11.1 11.1 0 0 1 5.82 0c2.22-1.51 3.2-1.2 3.2-1.2.64 1.6.24 2.78.12 3.08.74.82 1.2 1.86 1.2 3.13 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .6Z"/></svg>
+        </a>
+        <a href="https://wa.me/919914653675" target="_blank" rel="noopener" class="footer-social-btn" aria-label="WhatsApp">
+          <svg class="mark" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill="none" stroke="currentColor" stroke-width="1.9" d="M2 22l1.5-5A10 10 0 1 1 7 20.5Z"/><path d="M8 6.6c-.7 0-1.7 1.3-1.7 2.5 0 2.9 4.7 8.1 8.8 8.1 1.2 0 2.7-1 2.6-2.5l-3.1-1.5-1.4 1.4q-2.7-1.2-4-3.9l1.2-1.3-1.3-2.8Z"/></svg>
+        </a>
+        <a href="mailto:officialsourav2304@gmail.com" class="footer-social-btn" aria-label="Email">
+          <svg class="mark" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><g fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M3 6l9 7 9-7"/></g></svg>
+        </a>
+      </div>
 
     </div>
   </footer>
 
-
-
-
-
-  <!-- 
-    - #GO TO TOP
-  -->
-
-  <a href="#top" class="go-top" data-go-top title="Go to Top">
-    <ion-icon name="arrow-up"></ion-icon>
+  <!-- Floating Back to Top Button -->
+  <a href="#top" class="back-to-top-btn" data-go-top aria-label="Back to Top">
+    <ion-icon aria-hidden="true">↑</ion-icon>
   </a>
 
-
-
-
-
-  <!-- 
-    - custom js link
-  -->
+  <!-- Script -->
+<a href="https://wa.me/919914653675" target="_blank" rel="noopener" class="quick-chat" aria-label="Message Saurav on WhatsApp" title="WhatsApp">
+          <svg class="mark" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill="none" stroke="currentColor" stroke-width="1.9" d="M2 22l1.5-5A10 10 0 1 1 7 20.5Z"/><path d="M8 6.6c-.7 0-1.7 1.3-1.7 2.5 0 2.9 4.7 8.1 8.8 8.1 1.2 0 2.7-1 2.6-2.5l-3.1-1.5-1.4 1.4q-2.7-1.2-4-3.9l1.2-1.3-1.3-2.8Z"/></svg>
+        </a>
+  <dialog id="study" aria-labelledby="study-title">
+    <header><span id="position"></span><button type="button" aria-label="Close case study" autofocus>×</button></header>
+    <div id="detail"></div>
+    <footer><button type="button">← Previous</button><button type="button">Next project →</button></footer>
+  </dialog>
   <script src="script.js"></script>
-
-  <!-- 
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
 </body>
 
 </html>
